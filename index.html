@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ABTalks — Practice Real Challenges. Prepare Like It Matters.</title>
+<meta name="description" content="ABTalks helps students learn, practice and prepare through interactive challenges and realistic interview prep." />
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <span class="nav-logo-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <path d="M4 12L10 18L20 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="nav-logo-text">AB<span class="nav-logo-accent">Talks</span></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#challenges" class="nav-link">Challenges</a>
+      <a href="dashboard.html" class="nav-link">Dashboard</a>
+      <a href="#about" class="nav-link">About</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="#start" class="btn btn-primary btn-sm">Get Started</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div class="nav-mobile" id="navMobile">
+    <a href="#home" class="nav-mobile-link">Home</a>
+    <a href="#challenges" class="nav-mobile-link">Challenges</a>
+    <a href="dashboard.html" class="nav-mobile-link">Dashboard</a>
+    <a href="#about" class="nav-mobile-link">About</a>
+    <a href="#start" class="btn btn-primary nav-mobile-cta">Get Started</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+    <div class="hero-container">
+      <div class="hero-content" data-reveal>
+        <span class="eyebrow">Built for students, not spectators</span>
+        <h1 class="hero-title">
+          Learn by doing.<br>
+          Practice like it's <span class="text-gradient">the real thing.</span>
+        </h1>
+        <p class="hero-subtext">
+          ABTalks turns passive studying into active practice — real challenges,
+          realistic interview simulations, and a clear picture of what to improve next.
+        </p>
+        <div class="hero-actions">
+          <a href="#challenges" class="btn btn-primary btn-lg">Start Learning</a>
+          <a href="#challenges" class="btn btn-ghost btn-lg">Explore Challenges</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal>
+        <div class="card-stack">
+          <div class="challenge-mini-card stack-card-1">
+            <div class="mini-card-top">
+              <span class="tag tag-hard">Hard</span>
+              <span class="mini-card-time">32 min</span>
+            </div>
+            <p class="mini-card-title">System Design: Rate Limiter</p>
+            <div class="mini-card-bar"><span style="width:68%"></span></div>
+          </div>
+
+          <div class="challenge-mini-card stack-card-2">
+            <div class="mini-card-top">
+              <span class="tag tag-medium">Medium</span>
+              <span class="mini-card-time">18 min</span>
+            </div>
+            <p class="mini-card-title">Mock Interview: Behavioral Q&amp;A</p>
+            <div class="mini-card-bar"><span style="width:40%"></span></div>
+          </div>
+
+          <div class="challenge-mini-card stack-card-3">
+            <div class="mini-card-top">
+              <span class="tag tag-easy">Easy</span>
+              <span class="mini-card-time">10 min</span>
+            </div>
+            <p class="mini-card-title">Arrays &amp; Hashing Warm-up</p>
+            <div class="mini-card-bar"><span style="width:90%"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROBLEM / VALUE ============ -->
+  <section class="value" id="about">
+    <div class="section-container">
+      <div class="value-grid">
+        <div class="value-problem" data-reveal>
+          <span class="eyebrow">The problem</span>
+          <h2 class="section-title">Most students study passively — and it shows up later.</h2>
+          <ul class="problem-list">
+            <li>
+              <span class="problem-icon" aria-hidden="true">×</span>
+              <div>
+                <p class="problem-title">Passive learning</p>
+                <p class="problem-desc">Watching videos and re-reading notes feels productive, but it rarely transfers to real performance.</p>
+              </div>
+            </li>
+            <li>
+              <span class="problem-icon" aria-hidden="true">×</span>
+              <div>
+                <p class="problem-title">No realistic practice</p>
+                <p class="problem-desc">Textbook problems don't prepare you for the pressure of a real interview or assessment.</p>
+              </div>
+            </li>
+            <li>
+              <span class="problem-icon" aria-hidden="true">×</span>
+              <div>
+                <p class="problem-title">No clear signal to improve</p>
+                <p class="problem-desc">Without structured feedback, it's hard to know what's actually holding you back.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="value-solution" data-reveal>
+          <span class="eyebrow">The ABTalks approach</span>
+          <h2 class="section-title">Practice that mirrors the real challenge.</h2>
+          <p class="value-solution-text">
+            ABTalks replaces passive study with structured, hands-on challenges and simulated interviews —
+            so every session builds a skill you can actually use, and every result tells you exactly
+            what to work on next.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURE CARDS ============ -->
+  <section class="features">
+    <div class="section-container">
+      <div class="section-heading" data-reveal>
+        <span class="eyebrow">What you get</span>
+        <h2 class="section-title">Everything you need to prepare with confidence</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14H12L11 22L20 10H12L13 2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="feature-title">Interactive Challenges</h3>
+          <p class="feature-desc">Bite-sized, hands-on problems across topics — built to be solved, not just read.</p>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.6"/><path d="M12 2V5M12 19V22M22 12H19M5 12H2M19.07 4.93L16.95 7.05M7.05 16.95L4.93 19.07M19.07 19.07L16.95 16.95M7.05 7.05L4.93 4.93" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="feature-title">AI-Powered Practice</h3>
+          <p class="feature-desc">Adaptive sessions that respond to how you're actually doing, not a fixed script.</p>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 17L9 11L13 15L21 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7H21V13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="feature-title">Personalized Progress</h3>
+          <p class="feature-desc">A clear, honest view of your strengths and gaps — updated as you practice.</p>
+        </div>
+
+        <div class="feature-card" data-reveal>
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8 10H16M8 14H13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="feature-title">Real Interview Preparation</h3>
+          <p class="feature-desc">Simulated interviews that build the composure you can't get from notes alone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="how-it-works">
+    <div class="section-container">
+      <div class="section-heading" data-reveal>
+        <span class="eyebrow">The process</span>
+        <h2 class="section-title">Three steps. Zero fluff.</h2>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-item" data-reveal>
+          <span class="step-number">01</span>
+          <h3 class="step-title">Explore</h3>
+          <p class="step-desc">Browse challenges across topics and pick what matches where you are right now.</p>
+        </div>
+        <div class="step-item" data-reveal>
+          <span class="step-number">02</span>
+          <h3 class="step-title">Practice</h3>
+          <p class="step-desc">Work through realistic problems and simulated interviews at your own pace.</p>
+        </div>
+        <div class="step-item" data-reveal>
+          <span class="step-number">03</span>
+          <h3 class="step-title">Improve</h3>
+          <p class="step-desc">Get a clear breakdown of what went well and what to focus on next.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CHALLENGE PREVIEW ============ -->
+  <section class="challenges-preview" id="challenges">
+    <div class="section-container">
+      <div class="section-heading" data-reveal>
+        <span class="eyebrow">Sample challenges</span>
+        <h2 class="section-title">A taste of what you'll be solving</h2>
+      </div>
+
+      <div class="challenges-grid" id="challengesGrid">
+        <!-- Cards are rendered dynamically from CHALLENGES in script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats" id="dashboard">
+    <div class="section-container">
+      <div class="stats-grid">
+        <div class="stat-item" data-reveal>
+          <span class="stat-number" data-count="120">0</span>
+          <p class="stat-label">Practice Challenges</p>
+        </div>
+        <div class="stat-item" data-reveal>
+          <span class="stat-number" data-count="18">0</span>
+          <p class="stat-label">Skill Categories</p>
+        </div>
+        <div class="stat-item" data-reveal>
+          <span class="stat-number" data-count="45">0</span>
+          <p class="stat-label">Avg. Minutes to Complete</p>
+        </div>
+        <div class="stat-item" data-reveal>
+          <span class="stat-number" data-count="3">0</span>
+          <p class="stat-label">Practice Modes</p>
+        </div>
+      </div>
+      <p class="stats-note">Demo preview data — illustrative of the ABTalks product experience.</p>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="final-cta" id="start">
+    <div class="section-container final-cta-inner" data-reveal>
+      <h2 class="final-cta-title">Stop reviewing. Start practicing.</h2>
+      <p class="final-cta-text">Your next challenge is one click away.</p>
+      <a href="#home" class="btn btn-primary btn-lg">Start Learning — It's Free</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="section-container footer-container">
+    <div class="footer-brand">
+      <span class="nav-logo-text">AB<span class="nav-logo-accent">Talks</span></span>
+      <p class="footer-tagline">Practice with purpose.</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#home" class="footer-link">Home</a>
+      <a href="#challenges" class="footer-link">Challenges</a>
+      <a href="#dashboard" class="footer-link">Dashboard</a>
+      <a href="#about" class="footer-link">About</a>
+    </nav>
+
+    <div class="footer-social" aria-label="Social links">
+      <a href="#" class="footer-social-icon" aria-label="Twitter">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5 0-.28 0-.56-.05-.83A7.72 7.72 0 0023 3z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+      </a>
+      <a href="#" class="footer-social-icon" aria-label="LinkedIn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="1.4"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.4"/><path d="M10 9v12M10 13c0-2 2-4 4.5-4S19 11 19 13v8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+      </a>
+      <a href="#" class="footer-social-icon" aria-label="GitHub">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 00-3.16 19.5c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.1.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.4 9.4 0 015 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.69 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0012 2z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> ABTalks. Built for a hackathon, with real intent.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

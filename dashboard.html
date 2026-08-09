@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dashboard — ABTalks</title>
+<meta name="description" content="Your ABTalks practice dashboard — progress, recommendations, and recent activity." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="dashboard">
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <path d="M4 12L10 18L20 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="nav-logo-text">AB<span class="nav-logo-accent">Talks</span></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html#home" class="nav-link">Home</a>
+      <a href="index.html#challenges" class="nav-link">Challenges</a>
+      <a href="dashboard.html" class="nav-link active">Dashboard</a>
+      <a href="index.html#about" class="nav-link">About</a>
+    </nav>
+
+    <div class="nav-actions">
+      <div class="nav-profile">
+        <span class="nav-avatar" aria-hidden="true">K</span>
+        <span class="nav-profile-name">Komal</span>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="nav-mobile" id="navMobile">
+    <a href="index.html#home" class="nav-mobile-link">Home</a>
+    <a href="index.html#challenges" class="nav-mobile-link">Challenges</a>
+    <a href="dashboard.html" class="nav-mobile-link">Dashboard</a>
+    <a href="index.html#about" class="nav-mobile-link">About</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ WELCOME ============ -->
+  <section class="dash-welcome">
+    <div class="section-container">
+      <div class="dash-welcome-inner" data-reveal>
+        <div>
+          <h1 class="dash-greeting">Good morning, Komal</h1>
+          <p class="dash-subtext">Ready to practice something real today?</p>
+        </div>
+        <a href="#continue" class="btn btn-primary btn-lg">Continue Practice</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROGRESS OVERVIEW ============ -->
+  <section class="dash-section" id="dash-stats">
+    <div class="section-container">
+      <div class="dash-stats-grid">
+        <div class="dash-stat-card" data-reveal>
+          <div class="dash-stat-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <span class="dash-stat-value" id="statCompleted" data-count="0">0</span>
+          <p class="dash-stat-label">Practice Challenges Completed</p>
+        </div>
+
+        <div class="dash-stat-card" data-reveal>
+          <div class="dash-stat-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 20V12M12 20V4M20 20V8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <span class="dash-stat-value" id="statCategories" data-count="0">0</span>
+          <p class="dash-stat-label">Skill Categories</p>
+        </div>
+
+        <div class="dash-stat-card" data-reveal>
+          <div class="dash-stat-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7V12L15.5 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <span class="dash-stat-value" id="statAvgMinutes" data-count="0">0</span>
+          <p class="dash-stat-label">Avg. Minutes to Complete</p>
+        </div>
+
+        <div class="dash-stat-card" data-reveal>
+          <div class="dash-stat-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2C12 2 6 9 6 14a6 6 0 0012 0c0-2-1-3.5-2-5 .3 2-1 3-1 3-.2-2.5-2-4-2-6.5C13 4 12 2 12 2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <span class="dash-stat-value" id="statModes" data-count="0">0</span>
+          <p class="dash-stat-label">Practice Modes</p>
+        </div>
+      </div>
+      <p class="dash-stats-note">Calculated live from your completed challenges, stored in this browser.</p>
+    </div>
+  </section>
+
+  <!-- ============ CONTINUE PRACTICE ============ -->
+  <section class="dash-section" id="continue">
+    <div class="section-container">
+      <div class="dash-section-top">
+        <h2 class="dash-section-title">Continue Practice</h2>
+      </div>
+
+      <div class="dash-featured-card" data-reveal>
+        <div>
+          <div class="dash-featured-top">
+            <span class="tag tag-hard">Hard</span>
+            <span class="dash-featured-category">System Design</span>
+          </div>
+          <h3 class="dash-featured-title">Design a Rate Limiter</h3>
+          <p class="dash-featured-time">⏱ 30 min estimated</p>
+          <div class="dash-featured-progress-wrap">
+            <div class="dash-featured-progress-label">
+              <span>Progress</span>
+              <span>68%</span>
+            </div>
+            <div class="dash-progress-bar">
+              <span data-width="68"></span>
+            </div>
+          </div>
+        </div>
+        <div class="dash-featured-actions">
+          <a href="challenge.html?challenge=rate-limiter" class="btn btn-primary btn-lg">Continue Challenge</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RECOMMENDED ============ -->
+  <section class="dash-section">
+    <div class="section-container">
+      <div class="dash-section-top">
+        <h2 class="dash-section-title">Recommended for You</h2>
+        <a href="index.html#challenges" class="dash-section-link">View all →</a>
+      </div>
+
+      <div class="challenges-grid" id="recommendedGrid">
+        <!-- Cards are rendered dynamically from CHALLENGES in script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILL PROGRESS ============ -->
+  <section class="dash-section">
+    <div class="section-container">
+      <div class="dash-section-top">
+        <h2 class="dash-section-title">Skill Progress</h2>
+      </div>
+
+      <div class="dash-skills-list" data-reveal>
+        <div class="dash-skill-row">
+          <div class="dash-skill-top">
+            <span class="dash-skill-name">Problem Solving</span>
+            <span class="dash-skill-percent">80%</span>
+          </div>
+          <div class="dash-progress-bar"><span data-width="80"></span></div>
+        </div>
+
+        <div class="dash-skill-row">
+          <div class="dash-skill-top">
+            <span class="dash-skill-name">System Design</span>
+            <span class="dash-skill-percent">55%</span>
+          </div>
+          <div class="dash-progress-bar"><span data-width="55"></span></div>
+        </div>
+
+        <div class="dash-skill-row">
+          <div class="dash-skill-top">
+            <span class="dash-skill-name">Communication</span>
+            <span class="dash-skill-percent">64%</span>
+          </div>
+          <div class="dash-progress-bar"><span data-width="64"></span></div>
+        </div>
+
+        <div class="dash-skill-row">
+          <div class="dash-skill-top">
+            <span class="dash-skill-name">Technical Knowledge</span>
+            <span class="dash-skill-percent">72%</span>
+          </div>
+          <div class="dash-progress-bar"><span data-width="72"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RECENT ACTIVITY ============ -->
+  <section class="dash-section">
+    <div class="section-container">
+      <div class="dash-section-top">
+        <h2 class="dash-section-title">Recent Activity</h2>
+      </div>
+
+      <div class="dash-activity-list" id="activityList" data-reveal>
+        <!-- Populated dynamically from localStorage in script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ QUICK ACTIONS ============ -->
+  <section class="dash-section" style="padding-bottom: 90px;">
+    <div class="section-container">
+      <div class="dash-section-top">
+        <h2 class="dash-section-title">Quick Actions</h2>
+      </div>
+
+      <div class="dash-quick-actions" data-reveal>
+        <a href="index.html#challenges" class="btn btn-ghost btn-lg">Explore Challenges</a>
+        <a href="challenge.html?challenge=behavioral" class="btn btn-ghost btn-lg">Start Mock Interview</a>
+        <a href="#dash-stats" class="btn btn-ghost btn-lg">View Progress</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

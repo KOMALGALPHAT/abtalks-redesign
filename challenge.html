@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Challenge — ABTalks</title>
+<meta name="description" content="Practice a real ABTalks challenge." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="challenge">
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <path d="M4 12L10 18L20 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="nav-logo-text">AB<span class="nav-logo-accent">Talks</span></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html#home" class="nav-link">Home</a>
+      <a href="index.html#challenges" class="nav-link">Challenges</a>
+      <a href="dashboard.html" class="nav-link">Dashboard</a>
+      <a href="index.html#about" class="nav-link">About</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="index.html#challenges" class="btn btn-primary btn-sm">Get Started</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="nav-mobile" id="navMobile">
+    <a href="index.html#home" class="nav-mobile-link">Home</a>
+    <a href="index.html#challenges" class="nav-mobile-link">Challenges</a>
+    <a href="dashboard.html" class="nav-mobile-link">Dashboard</a>
+    <a href="index.html#about" class="nav-mobile-link">About</a>
+  </div>
+</header>
+
+<main>
+  <section class="dash-section">
+    <div class="section-container">
+
+      <a href="index.html#challenges" class="dash-section-link">← Back to Challenges</a>
+
+      <!-- ============ CHALLENGE CONTENT ============ -->
+      <div id="challengeContent" class="challenge-page-header">
+        <div class="dash-featured-top" style="margin-top: 24px;">
+          <span class="tag" id="chDifficulty">Difficulty</span>
+          <span class="dash-featured-category" id="chCategory">Category</span>
+        </div>
+
+        <h1 class="dash-featured-title" style="font-size: 32px;" id="chTitle">Challenge Title</h1>
+        <p class="dash-featured-time" id="chTime">⏱ -- min estimated</p>
+
+        <div class="challenge-block" style="margin-top: 32px;">
+          <h2 class="challenge-block-label">Description</h2>
+          <p class="challenge-block-text" id="chDescription"></p>
+        </div>
+
+        <div class="challenge-block">
+          <h2 class="challenge-block-label">Instructions</h2>
+          <p class="challenge-block-text" id="chInstructions"></p>
+        </div>
+
+        <div class="challenge-block">
+          <div class="dash-featured-progress-label" style="max-width: none;">
+            <span>Status</span>
+            <span id="chStatus" class="dash-status-badge">Not Started</span>
+          </div>
+        </div>
+
+        <div class="challenge-block">
+          <label class="dash-textarea-label" id="chAnswerLabel" for="chAnswer">Your answer</label>
+          <textarea id="chAnswer" class="dash-textarea" rows="8" placeholder="Type your response here..."></textarea>
+        </div>
+
+        <div class="dash-quick-actions">
+          <button id="btnSubmit" class="btn btn-outline btn-lg" type="button">Submit Answer</button>
+          <button id="btnComplete" class="btn btn-primary btn-lg" type="button">Complete Challenge</button>
+        </div>
+
+        <div id="successMsg" class="dash-success-box" style="display: none;">
+          ✅ Challenge completed! Great work — this has been saved to your progress and will show up on your dashboard.
+        </div>
+      </div>
+
+      <!-- ============ NOT FOUND STATE ============ -->
+      <div id="challengeNotFound" class="challenge-empty-state" style="display: none;">
+        <h2>Challenge not found</h2>
+        <p class="challenge-block-text" style="margin: 0 auto 24px;">
+          We couldn't find that challenge. It may have been moved, or the link is incorrect.
+        </p>
+        <a href="index.html#challenges" class="btn btn-primary btn-lg">Browse Challenges</a>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="section-container footer-container">
+    <div class="footer-brand">
+      <span class="nav-logo-text">AB<span class="nav-logo-accent">Talks</span></span>
+      <p class="footer-tagline">Practice with purpose.</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="index.html#home" class="footer-link">Home</a>
+      <a href="index.html#challenges" class="footer-link">Challenges</a>
+      <a href="dashboard.html" class="footer-link">Dashboard</a>
+      <a href="index.html#about" class="footer-link">About</a>
+    </nav>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> ABTalks. Built for a hackathon, with real intent.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

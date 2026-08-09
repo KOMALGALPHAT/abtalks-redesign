@@ -320,15 +320,41 @@ function renderRecentActivity() {
   }).join('');
 }
 
+/* ---- Backend API helper (falls back to local CHALLENGES if unavailable) ---- */
+
+const API_BASE = 'http://localhost:3000/api';
+
+async function fetchChallengeFromAPI(id) {
+  try {
+    const res = await fetch(`${API_BASE}/challenges/${id}`);
+    if (!res.ok) return null;
+    const json = await res.json();
+    return json && json.success ? json.data : null;
+  } catch (e) {
+    // Backend not running / network error — caller falls back to local data
+    return null;
+  }
+}
+
 /* ---- Challenge page ---- */
 
-function initChallengePage() {
+async function initChallengePage() {
   const params = new URLSearchParams(window.location.search);
   const id = params.get('challenge');
-  const challenge = CHALLENGES[id];
 
   const contentEl = document.getElementById('challengeContent');
   const notFoundEl = document.getElementById('challengeNotFound');
+
+  if (!id) {
+    if (contentEl) contentEl.style.display = 'none';
+    if (notFoundEl) notFoundEl.style.display = 'block';
+    return;
+  }
+
+  // Try the backend first; if it's unavailable or the id isn't found there,
+  // fall back to the local CHALLENGES object so the page still works offline.
+  const apiChallenge = await fetchChallengeFromAPI(id);
+  const challenge = apiChallenge || CHALLENGES[id];
 
   if (!challenge) {
     if (contentEl) contentEl.style.display = 'none';
